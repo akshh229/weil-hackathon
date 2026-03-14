@@ -1,6 +1,7 @@
-﻿## VortexCode1.2
+﻿'## VortexCode1.2 by Heavenly Rankers
 
-Project by team Heavenly Rankers.
+### Description
+A web-based code platform concept.
 
-### Instructions 
-Currently a skeleton project.
+### Instructions to run
+Open \index.html\ in any modern browser.'
